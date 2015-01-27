@@ -1,0 +1,1 @@
+TokenXML is a lightweight standalone XML parser that tokenizes XML nodes using a DOM style parser. Currently it is incomplete but the vision is that it will be a highly portable vanilla Java XML parser. 
